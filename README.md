@@ -1,5 +1,7 @@
 # cs61b-sp18
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](https://github.com/the-shop/mitnc)
+
 [README_EN.md](README_EN.md)
 
 介绍：<https://blog.csdn.net/li12ji34an/article/details/105821558>
